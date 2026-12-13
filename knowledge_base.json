@@ -1,0 +1,73 @@
+
+{
+    "apple_pie": {
+        "name": "Apple Pie",
+        "name_it": "Torta di mele",
+        "ingredients": ["mele", "farina", "zucchero", "burro", "uova", "cannella"],
+        "calories_per_100g": 265,
+        "description": "Dolce da forno preparato con mele e pasta frolla."
+    },
+    "caesar_salad": {
+        "name": "Caesar Salad",
+        "name_it": "Insalata Caesar",
+        "ingredients": ["lattuga", "pollo", "parmigiano", "crostini", "salsa Caesar"],
+        "calories_per_100g": 180,
+        "description": "Insalata con pollo, crostini e salsa cremosa."
+    },
+    "cheesecake": {
+        "name": "Cheesecake",
+        "name_it": "Cheesecake",
+        "ingredients": ["formaggio cremoso", "biscotti", "burro", "zucchero", "uova"],
+        "calories_per_100g": 320,
+        "description": "Dolce cremoso con base di biscotti e formaggio."
+    },
+    "french_fries": {
+        "name": "French Fries",
+        "name_it": "Patatine fritte",
+        "ingredients": ["patate", "olio", "sale"],
+        "calories_per_100g": 312,
+        "description": "Patate tagliate a bastoncino e fritte."
+    },
+    "hamburger": {
+        "name": "Hamburger",
+        "name_it": "Hamburger",
+        "ingredients": ["pane", "carne bovina", "lattuga", "pomodoro", "formaggio"],
+        "calories_per_100g": 295,
+        "description": "Panino farcito con carne e altri ingredienti."
+    },
+    "hot_dog": {
+        "name": "Hot Dog",
+        "name_it": "Hot dog",
+        "ingredients": ["pane", "wurstel", "senape", "ketchup"],
+        "calories_per_100g": 290,
+        "description": "Panino morbido farcito con wurstel e condimenti."
+    },
+    "ice_cream": {
+        "name": "Ice Cream",
+        "name_it": "Gelato",
+        "ingredients": ["latte", "panna", "zucchero", "aromi"],
+        "calories_per_100g": 207,
+        "description": "Dessert freddo e cremoso disponibile in diversi gusti."
+    },
+    "pizza": {
+        "name": "Pizza",
+        "name_it": "Pizza",
+        "ingredients": ["farina", "pomodoro", "mozzarella", "olio", "basilico"],
+        "calories_per_100g": 266,
+        "description": "Piatto italiano a base di impasto, pomodoro e condimenti."
+    },
+    "sushi": {
+        "name": "Sushi",
+        "name_it": "Sushi",
+        "ingredients": ["riso", "pesce", "alga nori", "aceto di riso"],
+        "calories_per_100g": 150,
+        "description": "Preparazione giapponese a base di riso e ingredienti vari."
+    },
+    "waffles": {
+        "name": "Waffles",
+        "name_it": "Waffle",
+        "ingredients": ["farina", "uova", "latte", "burro", "zucchero"],
+        "calories_per_100g": 291,
+        "description": "Dolce cotto su piastra con caratteristica forma a griglia."
+    }
+}
